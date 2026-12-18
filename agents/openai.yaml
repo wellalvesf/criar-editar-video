@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar e editar vídeo"
+  short_description: "Corta, legenda, monta e cria vídeos e cenas com IA no seu computador"
+  default_prompt: "Use $criar-editar-video para me ajudar com um vídeo."
